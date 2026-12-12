@@ -12,7 +12,7 @@ const page = () => {
           </Text>
 
           <Text className="mt-10 text-justify">
-            The Center for Advanced Political Studies (CAPS) is an
+            The Center for Advanced Policy Studies (CAPS) is an
             interdisciplinary academic and research institute dedicated to
             the systematic exploration of Islamic intellectual traditions.
           </Text>

@@ -27,7 +27,7 @@ export default function NavbarHeader({
                 md:text-sm lg:text-base
               `}
             >
-              CENTER FOR ADVANCED POLITICAL STUDIES
+              CENTER FOR ADVANCED POLICY STUDIES
             </Text>
           </Link>
         </div>

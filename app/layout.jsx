@@ -10,7 +10,7 @@ export const metadata = {
   ),
 
   title: {
-    default: "CAPS | Center for Advanced Political Studies",
+    default: "CAPS | Center for Advanced Policy Studies",
     template: "%s | CAPS",
   },
 
@@ -34,7 +34,7 @@ export const metadata = {
   },
 
   openGraph: {
-    title: "CAPS | Center for Advanced Political Studies",
+    title: "CAPS | Center for Advanced Policy Studies",
     description:
       "To advance Islamic intellectual inquiry and empower Muslims to critically engage with Islam and modernity, intellectual history, political thought, and methodological question.",
     siteName: "CAPS",
@@ -44,7 +44,7 @@ export const metadata = {
         url: "/images/CAPS-logo.png",
         width: 1200,
         height: 630,
-        alt: "CAPS | Center for Advanced Political Studies",
+        alt: "CAPS | Center for Advanced Policy Studies",
       },
     ],
   },
