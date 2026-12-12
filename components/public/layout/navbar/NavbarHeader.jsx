@@ -23,7 +23,7 @@ export default function NavbarHeader({
             <Text
               variant="normalText"
               className={`
-                hidden sm:block leading-tight font-semibold sm:text-xs md:w-70
+                hidden sm:block leading-tight font-semibold sm:text-xs md:w-60
                 md:text-sm lg:text-base
               `}
             >
